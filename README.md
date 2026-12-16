@@ -107,3 +107,13 @@ Completed initial analysis and dashboard development. Final documentation and po
 
 **Developed by:** Minakshi Singh  
 **Project:** HotelIQ – Hotel Business Intelligence
+## Live Tableau Dashboard
+
+Explore the interactive HotelIQ dashboards on Tableau Public:
+
+**[View HotelIQ – Hotel Business Intelligence](https://public.tableau.com/app/profile/minakshi.singh6965/viz/HotelIQHotelBusinessIntelligence/HOTELIQEXECUTIVEOVERVIEW)**
+
+The published workbook includes:
+- Executive Overview
+- Cancellation Intelligence
+- Hotel & Seasonal Performance
