@@ -117,3 +117,22 @@ The published workbook includes:
 - Executive Overview
 - Cancellation Intelligence
 - Hotel & Seasonal Performance
+
+  
+## Live Tableau Dashboard
+
+Explore the interactive HotelIQ dashboards:
+
+[View HotelIQ on Tableau Public](https://public.tableau.com/app/profile/minakshi.singh6965/viz/HotelIQHotelBusinessIntelligence/HOTELIQEXECUTIVEOVERVIEW)
+
+## Project Preview
+
+### Executive Overview
+![HotelIQ Executive Overview](dashboard-1-executive-overview.png)
+
+### Cancellation Intelligence
+![HotelIQ Cancellation Intelligence](dashboard-2-cancellation-intelligence.png)
+
+### Hotel & Seasonal Performance
+![HotelIQ Hotel Performance](dashboard-3-hotel-seasonal-performance.png)
+
